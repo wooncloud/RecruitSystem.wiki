@@ -1,4 +1,4 @@
-# 제이쿼리
+# jQuery
 [jquery](https://jquery.com/)
 ```html
 <script src="https://cdn.jsdelivr.net/npm/jquery@3.6.0/dist/jquery.min.js"></script>
